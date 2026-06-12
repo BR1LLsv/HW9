@@ -1,0 +1,2 @@
+Login: Admin
+Password: 12345678
