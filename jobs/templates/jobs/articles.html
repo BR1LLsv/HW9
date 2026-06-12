@@ -1,0 +1,13 @@
+{% extends "jobs/base.html" %}
+{% block content %}
+<h1>Статті про кар'єру та ІТ</h1>
+{% for article in articles %}
+    <div style="margin-bottom: 15px;">
+        <h3><a href="{% url 'article_detail' article.id %}">{{ article.title }}</a></h3>
+        <p>{{ article.short_description }}</p>
+        <small>Дата: {{ article.created_at }}</small>
+    </div>
+{% empty %}
+    <p>Статей ще немає.</p>
+{% endfor %}
+{% endblock %}

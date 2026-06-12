@@ -1,0 +1,22 @@
+{% load static %} <!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Сайт пошуку вакансій</title>
+    <link rel="stylesheet" href="{% static 'jobs/style.css' %}">
+</head>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Головна</a> |
+        <a href="{% url 'vacancies' %}">Вакансії</a> |
+        <a href="{% url 'add_vacancy' %}">Додати вакансію</a> |
+        <a href="{% url 'articles' %}">Статті</a> |
+        <a href="{% url 'add_article' %}">Додати статтю</a> |
+        <a href="{% url 'about' %}">Про нас</a>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>

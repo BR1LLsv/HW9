@@ -1,0 +1,13 @@
+{% extends "jobs/base.html" %}
+{% block content %}
+<h1>{{ vacancy.title }}</h1>
+<h2>Компанія: {{ vacancy.company }}</h2>
+<p><strong>Місто:</strong> {{ vacancy.location }}</p>
+<p><strong>Зарплата:</strong> {{ vacancy.salary }} грн</p>
+<p><strong>Необхідний досвід:</strong> {{ vacancy.experience }}</p>
+<hr>
+<p><strong>Опис вакансії:</strong></p>
+<p>{{ vacancy.description }}</p>
+<hr>
+<small>Опубліковано: {{ vacancy.created_at }}</small>
+{% endblock %}

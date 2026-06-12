@@ -1,0 +1,21 @@
+{% extends "jobs/base.html" %}
+{% block content %}
+<h1>Вітаємо на сайті пошуку роботи!</h1>
+<h2>Останні вакансії:</h2>
+<ul>
+    {% for vacancy in latest_vacancies %}
+        <li>{{ vacancy.title }} ({{ vacancy.company }}) - <a href="{% url 'vacancy_detail' vacancy.id %}">Детальніше</a></li>
+    {% empty %}
+        <li>Вакансій поки немає.</li>
+    {% endfor %}
+</ul>
+
+<h2>Останні статті:</h2>
+<ul>
+    {% for article in latest_articles %}
+        <li><a href="{% url 'article_detail' article.id %}">{{ article.title }}</a></li>
+    {% empty %}
+        <li>Статей поки немає.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

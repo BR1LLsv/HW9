@@ -1,0 +1,9 @@
+{% extends "jobs/base.html" %}
+{% block content %}
+<h1>{{ article.title }}</h1>
+<small>Опубліковано: {{ article.created_at }}</small>
+<hr>
+<p>{{ article.content }}</p>
+<hr>
+<a href="{% url 'articles' %}">← Назад до статей</a>
+{% endblock %}
